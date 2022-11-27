@@ -1,4 +1,4 @@
-Welcome to the kazza-roadmap wiki!
+👋 Welcome to the Kazza.com Wiki!
 
 ### Table of content
 * Getting Started
